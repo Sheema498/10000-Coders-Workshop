@@ -1,0 +1,50 @@
+[
+  {
+    "date": "2026-07-21",
+    "student_id": "STU1001",
+    "status": "Present",
+    "marked_by": "admin"
+  },
+  {
+    "date": "2026-07-21",
+    "student_id": "STU1002",
+    "status": "Present",
+    "marked_by": "admin"
+  },
+  {
+    "date": "2026-07-21",
+    "student_id": "STU1003",
+    "status": "Absent",
+    "marked_by": "admin"
+  },
+  {
+    "date": "2026-07-21",
+    "student_id": "STU1004",
+    "status": "Present",
+    "marked_by": "admin"
+  },
+  {
+    "date": "2026-07-20",
+    "student_id": "STU1001",
+    "status": "Present",
+    "marked_by": "admin"
+  },
+  {
+    "date": "2026-07-20",
+    "student_id": "STU1002",
+    "status": "Present",
+    "marked_by": "admin"
+  },
+  {
+    "date": "2026-07-20",
+    "student_id": "STU1003",
+    "status": "Present",
+    "marked_by": "admin"
+  },
+  {
+    "date": "2026-07-20",
+    "student_id": "STU1004",
+    "status": "Absent",
+    "marked_by": "admin"
+  }
+]

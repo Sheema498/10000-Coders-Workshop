@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ANN101",
+    "title": "Welcome to New Academic Session 2026-27",
+    "description": "Classes for all departments will commence on July 25th, 2026. Please check your course schedules on the student portal.",
+    "date": "2026-07-21",
+    "author": "admin"
+  },
+  {
+    "id": "ANN102",
+    "title": "Annual Campus Tech Fest Registration Open",
+    "description": "Register for hackathons, robotics, and coding competitions. Early bird registrations close next week.",
+    "date": "2026-07-20",
+    "author": "admin"
+  }
+]

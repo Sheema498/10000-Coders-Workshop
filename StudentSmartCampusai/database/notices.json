@@ -1,0 +1,26 @@
+[
+  {
+    "id": "NOT201",
+    "title": "Mid-Semester Examination Schedule Published",
+    "description": "The mid-semester examination timetable for all undergraduate programs is now available in the examination office and online portal.",
+    "category": "Examination",
+    "date": "2026-07-21",
+    "author": "admin"
+  },
+  {
+    "id": "NOT202",
+    "title": "Campus Placement Drive - Tech Mahindra & Infosys",
+    "description": "Pre-placement talks and interview rounds for final year students will take place on August 2nd at the Auditorium.",
+    "category": "Placement",
+    "date": "2026-07-20",
+    "author": "admin"
+  },
+  {
+    "id": "NOT203",
+    "title": "Independence Day Holiday Notification",
+    "description": "The campus will remain closed on August 15th on account of Independence Day. Flag hoisting ceremony at 08:30 AM.",
+    "category": "Holiday",
+    "date": "2026-07-19",
+    "author": "admin"
+  }
+]

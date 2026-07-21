@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-07-21 14:48:56",
+    "user": "sheema123",
+    "action": "Login",
+    "details": "User successfully authenticated"
+  },
+  {
+    "timestamp": "2026-07-21 14:48:31",
+    "user": "sheema123",
+    "action": "User Registered",
+    "details": "Account created for sheema"
+  },
+  {
+    "timestamp": "2026-07-21 10:00:00",
+    "user": "admin",
+    "action": "System Initialized",
+    "details": "Database initialized with default schema"
+  },
+  {
+    "timestamp": "2026-07-21 10:05:00",
+    "user": "admin",
+    "action": "Attendance Updated",
+    "details": "Marked attendance for date 2026-07-21"
+  }
+]

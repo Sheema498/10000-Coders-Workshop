@@ -1,0 +1,50 @@
+[
+  {
+    "student_id": "STU1001",
+    "full_name": "Aarav Sharma",
+    "gender": "Male",
+    "department": "Computer Science & Engineering",
+    "year": "3rd Year",
+    "semester": "Semester 5",
+    "email": "aarav.sharma@campus.edu",
+    "phone": "+91 9876543210",
+    "address": "Building 12, Innovation Block, Tech Campus",
+    "created_at": "2026-07-20 09:00:00"
+  },
+  {
+    "student_id": "STU1002",
+    "full_name": "Ananya Verma",
+    "gender": "Female",
+    "department": "Electrical Engineering",
+    "year": "2nd Year",
+    "semester": "Semester 3",
+    "email": "ananya.verma@campus.edu",
+    "phone": "+91 9876543211",
+    "address": "Hostel B, Suite 204, Smart Campus",
+    "created_at": "2026-07-20 09:30:00"
+  },
+  {
+    "student_id": "STU1003",
+    "full_name": "Rohan Patel",
+    "gender": "Male",
+    "department": "Mechanical Engineering",
+    "year": "4th Year",
+    "semester": "Semester 7",
+    "email": "rohan.patel@campus.edu",
+    "phone": "+91 9876543212",
+    "address": "Sector 4, Green Avenue, City",
+    "created_at": "2026-07-20 10:00:00"
+  },
+  {
+    "student_id": "STU1004",
+    "full_name": "Diya Gupta",
+    "gender": "Female",
+    "department": "Computer Science & Engineering",
+    "year": "1st Year",
+    "semester": "Semester 1",
+    "email": "diya.gupta@campus.edu",
+    "phone": "+91 9876543213",
+    "address": "Block C, Metro Enclave",
+    "created_at": "2026-07-20 10:30:00"
+  }
+]
